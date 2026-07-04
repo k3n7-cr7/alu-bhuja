@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Professional Palette -->
+    <color name="primary">#2B3D4F</color> <!-- Sophisticated Charcoal/Blue -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#E3E9F0</color>
+    <color name="onPrimaryContainer">#1A2634</color>
+
+    <color name="secondary">#546E7A</color> <!-- Professional Grey-Blue -->
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#CFD8DC</color>
+    <color name="onSecondaryContainer">#263238</color>
+
+    <color name="tertiary">#78909C</color>
+    <color name="onTertiary">#FFFFFF</color>
+
+    <!-- Neutrals - Clean and Spacious -->
+    <color name="background">#F8F9FA</color>
+    <color name="onBackground">#1C1B1F</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#1C1B1F</color>
+    <color name="surfaceVariant">#F1F3F4</color>
+    <color name="onSurfaceVariant">#444746</color>
+    <color name="outline">#747775</color>
+
+    <!-- Semantic Colors - Refined -->
+    <color name="payment_success">#2E7D32</color>
+    <color name="payment_pending">#F57C00</color>
+    <color name="payment_failed">#C62828</color>
+
+    <color name="accent_blue">#1976D2</color>
+    <color name="accent_pink">#AD1457</color>
+</resources>

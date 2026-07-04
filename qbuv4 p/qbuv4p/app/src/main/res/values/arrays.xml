@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_entries">
+        <item>English</item>
+        <item>Hindi</item>
+    </string-array>
+    <string-array name="language_values">
+        <item>en</item>
+        <item>hi</item>
+    </string-array>
+
+    <string-array name="app_filter_entries">
+        <item>Google Pay</item>
+        <item>PhonePe</item>
+        <item>Paytm</item>
+    </string-array>
+    <string-array name="app_filter_values">
+        <item>com.google.android.apps.nbu.paisa.user</item>
+        <item>com.phonepe.app</item>
+        <item>net.one97.paytm</item>
+    </string-array>
+    <string-array name="default_app_filters">
+        <item>com.google.android.apps.nbu.paisa.user</item>
+        <item>com.phonepe.app</item>
+        <item>net.one97.paytm</item>
+    </string-array>
+
+    <string-array name="theme_entries">
+        <item>Light</item>
+        <item>Dark</item>
+        <item>System Default</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+</resources>

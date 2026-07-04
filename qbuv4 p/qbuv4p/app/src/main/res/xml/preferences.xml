@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory app:title="Voice Settings">
+
+        <ListPreference
+            app:defaultValue="en"
+            app:entries="@array/language_entries"
+            app:entryValues="@array/language_values"
+            app:key="pref_language"
+            app:title="Language"
+            app:summary="Select voice announcement language" />
+
+        <ListPreference
+            app:defaultValue="system"
+            app:entries="@array/theme_entries"
+            app:entryValues="@array/theme_values"
+            app:key="pref_theme"
+            app:title="App Theme"
+            app:summary="Switch between Light and Dark mode" />
+
+        <SeekBarPreference
+            app:defaultValue="10"
+            app:key="pref_speech_speed"
+            android:max="20"
+            app:min="1"
+            app:title="Speech Speed" />
+
+        <SeekBarPreference
+            app:defaultValue="10"
+            app:key="pref_speech_volume"
+            android:max="10"
+            app:min="1"
+            app:title="Speech Volume" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Announcement Content">
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="pref_announce_name"
+            app:title="Announce Payer Name" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="pref_announce_amount"
+            app:title="Announce Amount" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="App Filters">
+
+        <MultiSelectListPreference
+            app:defaultValue="@array/default_app_filters"
+            app:entries="@array/app_filter_entries"
+            app:entryValues="@array/app_filter_values"
+            app:key="pref_app_filters"
+            app:title="Enabled Apps"
+            app:summary="Select apps to announce payments for" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="System">
+
+        <Preference
+            app:key="pref_battery_optimization"
+            app:title="Battery Optimization"
+            app:summary="Disable for better reliability" />
+
+        <Preference
+            app:key="pref_about"
+            app:title="About AWAJ SEWA"
+            app:summary="Version 1.0" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

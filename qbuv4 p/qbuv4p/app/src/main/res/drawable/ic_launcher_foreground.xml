@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Speaker Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,45 L34,45 L48,31 L48,77 L34,63 L22,63 Z" />
+
+    <!-- Voice Waves -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M56,42 Q64,54 56,66" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M66,32 Q80,54 66,76" />
+
+    <!-- Currency Coin (Bottom Right area) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M75,75 m-12,0 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0" />
+
+    <!-- Stylized Rupee Symbol (₹) -->
+    <path
+        android:strokeColor="#6750A4"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M71,71 L79,71 M71,74 L79,74 M78,71 C72,71 72,79 78,79 M74,76 L79,82" />
+</vector>
